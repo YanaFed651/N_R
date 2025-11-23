@@ -1,0 +1,426 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    
+}
+
+/* Общие стили (по умолчанию для мобильных) */
+body {
+    font-size: 16px;
+}
+ .card1 .card2 .card3 .card4  {
+    flex-direction: column; /* Собираем карточки в столбец */
+    align-items: center; /* Центрируем карточки по горизонтали */
+  }
+
+/* Стили для планшетов */
+@media screen and (min-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+}
+
+/* Стили для компьютеров */
+@media screen and (min-width: 1024px) {
+    body {
+        font-size: 20px;
+    }
+}
+
+body {
+ background: -webkit-linear-gradient(101deg, #2599cb,#23c2cd,#3d47d1,#3e218c,#8c3fd9);/* Chrome 10-25, Safari 5.1-6 */                          background: linear-gradient(101deg, #2599cb,#23c2cd,#3d47d1,#3e218c,#8c3fd9);/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */                                              
+}
+
+.header {
+ background: -webkit-linear-gradient(360deg, #2599cb,#23c2cd,#3d47d1,#3e218c,#8c3fd9);/* Chrome 10-25, Safari 5.1-6 */                          background: linear-gradient(360deg, #2599cb,#23c2cd,#3d47d1,#3e218c,#8c3fd9);/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */                                             
+color: azure;
+    text-decoration: none;
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Размещает элементы на краях */
+    align-items: center; /* Выравнивает элементы по вертикали */
+   padding: 10px 20px;
+    position: fixed;
+    margin-bottom:auto
+    
+    
+    
+}
+
+.nav a {
+    color: aliceblue;
+    text-decoration: none;
+    margin: 10px 20px;
+    border-radius: 9px;
+    transition: 1s;
+    
+    }
+
+.nav a:hover {
+    color: cornflowerblue;
+    background-color: aqua;
+    margin: 10px 20px;
+    transition: 1s;
+    
+}
+
+.logo img {
+    width: 70px;
+    height: 50px;
+    padding-left: 6px;
+    padding: 10px;
+    margin-left: 154px;
+        
+}
+.block1 {
+    color: aliceblue;
+    height: auto;
+    margin: 10px 20px;
+    padding: 210px 30px;
+    padding-top;
+    
+    text-align: center;
+    width: 100%;
+    line-height: 50px
+  
+   }
+.buttom {
+    background-color: #dc12ec;
+    color: aliceblue;
+    border: double;
+    border-radius: 36px;
+    height: 30px;
+    width: 120px;
+    text-decoration: dashed;
+    transition: 1s;
+    
+}
+
+.buttom:hover {
+    background-color: #8e4594;
+    color: aliceblue;
+    border: double;
+    border-radius: 36px;
+    height: 38px;
+    width: 133px;
+    text-decoration: dashed;
+    transition: 1s;
+       
+}
+
+.block2 {
+    color: #121518;
+    background-color: aliceblue;
+    height: auto;
+    margin: 10px 6px;
+    padding: 14px 9px;
+    border-radius: 10px;
+    
+    text-align: center;
+    width: 100%;
+    line-height: 30px;
+    display: flex; /* Включает Flexbox */
+  flex-direction: column; /* Размещает дочерние элементы по вертикали */
+  align-items: center;
+    
+    
+     }
+.card1  {
+    border: 2px solid black;
+    border-radius: 17px;
+    text-align: center; /* Выравнивает текст заголовка по центру */
+  margin-bottom: 20px; 
+    box-shadow: -4px 2px 4px 4px rgba(0, 0, 0, 0.1);
+    width: 40%;
+    height: auto;
+    margin: 10px 
+   
+}
+.text-b2 {
+    text-align: center;
+    padding: 10px;
+}
+.allcard {
+    display: flex;
+    justify-content: center;
+    font-size: 14px;
+    
+    
+}
+
+.allcard img {
+    height: 20px;
+    width: 20px;
+    margin: 8px;
+    
+}
+
+.block3 {
+    color: aliceblue;
+ 
+    height: auto;
+    margin: 10px 6px;
+    padding: 14px 9px;
+    border-radius: 10px;
+    text-align: center;
+    width: 100%;
+    line-height: 30px;
+    display:flexboxf/* Включает Flexbox */
+  flex-direction: column; /* Размещает дочерние элементы по вертикали */
+  align-items: center;
+        
+     }
+
+.card3  {
+    border: 1px solid #23c2cd;
+    background-color: #23c2cd;
+    border-radius: 9px;
+    text-align: center; /* Выравнивает текст заголовка по центру */
+  margin-bottom: 20px; 
+    width: 40%;
+    height: auto;
+    margin: 10px;
+    
+        
+   
+}
+.allcard3 {
+    display: flex;
+    justify-content: center;
+    font-size: 14px
+    
+}
+.allcard3 img {
+    height: 20px;
+    width: 20px;
+    margin: 8px;
+    display:flex;
+    
+}
+
+.text-b3 {
+   
+    text-align: center;
+    padding: 31px 
+        
+}
+
+.h2-b3 {
+margin: 0; /* Убирает стандартный отступ у заголовка */
+  font-size: 20px;
+  font-weight: 15px;
+color: black
+}
+    
+
+.block4 {
+    margin: 37px;
+    background-color: aliceblue;
+    border-radius: 9px;
+    padding: 29px 20px;
+    flex-direction: column 
+    
+  }
+
+.text-b4 {
+    text-align: center;
+    padding: 8px;
+}
+
+.block4 img {
+ width: 32px;
+
+    border-radius: 33px;
+    
+
+}
+.card4 {
+    border: 5px solid;
+   
+    
+   
+}
+.right {
+    width: 595px;
+}
+
+
+.card-section {
+  display: flex;
+  flex-direction: column; /* Карточки будут располагаться друг под другом */
+  gap: 20px; /* Отступы между карточками */
+
+}
+
+.card {
+  display: flex; /* Располагает изображение и текст в ряд */
+  gap: -5px; /* Отступы между изображением и текстом */
+  border: -1px solid #ccc; /* Необязательная рамка */
+    border-radius: 4px;
+    padding: 6px;
+    margin: 10px;
+    background-color: #defbfb;
+    font-size: 16px;
+}
+
+.card-image {
+  width: 22px; /* Ширина изображения */
+  height: 41px; /* Высота изображения */
+  object-fit: cover; /* Сохраняет пропорции и обрезает лишнее */
+    margin: 34px 28px;
+   
+
+
+}
+
+.card-content {
+  flex-grow: 1; /* Позволяет текстовому контенту занять оставшееся место */
+   padding: 25px 2px
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+
+.footer {
+    color: aliceblue;
+    font-size: 14px;
+    padding: 10px 9px;
+    margin: 19px;
+    text-align: center;
+     line-height: 26px
+  
+   
+}
+
+@media (min-width: 300px) and (max-width: 1200px) {
+    /* Меню */
+
+    .header {
+        height: 200px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .nav a {
+        display: block;
+    }
+
+    .nav {
+        display: flex;
+        flex-direction: column;
+    }
+    /* Блок 1 */
+
+    .block1 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .text-block1 {
+        font-size: 14px;
+    }
+
+    /* карточки */
+    .allcard .allcard3 .card1 .card3 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-text {
+        font-size: 16px;
+    }
+
+    .card1 .card3 {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .card button {
+        font-size: 14px;
+    }
+
+    
+    /* футер */
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+
+.allcard,
+.allcard3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px; /* Отступы между карточками */
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+/* Стили для карточек */
+.card1,
+.card3 {
+  flex: 1 1 calc(100% / 1 - 16px); /* 1 карточка в ряд на мобильных */
+  max-width: 100%;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Адаптация для экранов шире 480px (небольшие смартфоны в альбомной ориентации) */
+@media (min-width: 480px) {
+  .card1,
+  .card3 {
+    flex: 1 1 calc(50% - 8px); /* 2 карточки в ряд */
+    max-width: calc(50% - 8px);
+  }
+}
+
+/* Адаптация для планшетов и больших смартфонов (ширина экрана от 768px) */
+@media (min-width: 768px) {
+  .card1,
+  .card3 {
+    flex: 1 1 calc(33.333% - 12px); /* 3 карточки в ряд */
+    max-width: calc(33.333% - 12px);
+  }
+}
+
+/* Для десктопов (ширина экрана от 1024px) */
+@media (min-width: 1024px) {
+  .card1,
+  .card3 {
+    flex: 1 1 calc(25% - 16px); /* 4 карточки в ряд */
+    max-width: calc(25% - 16px);
+  }
+}
+
+
+
+/* Стили для заголовков и текста внутри карточек */
+.card1 h2,
+.card3 h2 {
+  margin: 16px 16px 8px;
+  font-size: 1.1rem;
+}
+
+.card1 p,
+.card3 p {
+  margin: 0 16px 16px;
+  color: #666;
+  line-height: 1.5;
+}
+
+
